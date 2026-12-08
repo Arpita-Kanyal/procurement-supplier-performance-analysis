@@ -1,0 +1,401 @@
+﻿PO_ID,Order_Date,Supplier,Category,Item,Quantity,Unit_Price,Total_Cost,Expected_Delivery,Actual_Delivery,Payment_Terms,Buyer,Region,Delay_Days,Delivery_Status,On_Time_Flag,Month
+PO-2026-0001,"April 17, 2026",Evergreen Office Solutions,Office Supplies,Ball Pen Box,200,169.21,33842,22-04-2026,22-04-2026,Net 15,P. Singh,South,0,On Time,1,April 2026
+PO-2026-0002,"October 21, 2026",Alpha Industrial Supplies,Maintenance,Air Filter,10,524.66,5246.6,11-11-2026,11-11-2026,Net 15,A. Sharma,North,0,On Time,1,October 2026
+PO-2026-0003,"July 7, 2026",Global Maintenance Hub,Maintenance,Bearing Set,50,1004.43,50221.5,12-07-2026,12-07-2026,Net 15,P. Singh,East,0,On Time,1,July 2026
+PO-2026-0004,"March 30, 2026",BrightSource Traders,Office Supplies,Printer Cartridge,500,1172.62,586310,13-04-2026,13-04-2026,Net 45,N. Verma,East,0,On Time,1,March 2026
+PO-2026-0005,"February 4, 2026",Global Maintenance Hub,Raw Materials,Copper Wire,300,320.78,96234,11-02-2026,11-02-2026,Net 30,R. Mehta,South,0,On Time,1,February 2026
+PO-2026-0006,"September 27, 2026",FastTrack Components,IT Equipment,Optical Mouse,150,371,55650,04-10-2026,04-10-2026,Due on Receipt,S. Iyer,West,0,On Time,1,September 2026
+PO-2026-0007,"October 7, 2026",InstaPro Materials,Packaging,Corrugated Box,50,35.43,1771.5,12-10-2026,12-10-2026,Due on Receipt,A. Sharma,West,0,On Time,1,October 2026
+PO-2026-0008,"May 19, 2026",Delta Packaging Co.,Packaging,Stretch Film,25,190.74,4768.5,02-06-2026,02-06-2026,Due on Receipt,R. Mehta,North,0,On Time,1,May 2026
+PO-2026-0009,"September 25, 2026",Kinetic Tools & Hardware,Maintenance,Air Filter,50,544.85,27242.5,02-10-2026,02-10-2026,Advance 50%,A. Sharma,East,0,On Time,1,September 2026
+PO-2026-0010,"September 14, 2026",BrightSource Traders,Packaging,Stretch Film,150,195.64,29346,19-09-2026,19-09-2026,Net 45,R. Mehta,South,0,On Time,1,September 2026
+PO-2026-0011,"August 19, 2026",Evergreen Office Solutions,Office Supplies,Ball Pen Box,75,188.06,14104.5,24-08-2026,24-08-2026,Net 30,S. Iyer,West,0,On Time,1,August 2026
+PO-2026-0012,"October 11, 2026",Global Maintenance Hub,Maintenance,Bearing Set,300,975.01,292503,25-10-2026,24-10-2026,Advance 50%,N. Verma,West,0,On Time,1,October 2026
+PO-2026-0013,"August 19, 2026",Kinetic Tools & Hardware,Maintenance,Air Filter,300,563.55,169065,22-08-2026,22-08-2026,Net 30,P. Singh,North,0,On Time,1,August 2026
+PO-2026-0014,"August 22, 2026",FastTrack Components,Raw Materials,Copper Wire,50,293.91,14695.5,12-09-2026,12-09-2026,Net 45,A. Sharma,South,0,On Time,1,August 2026
+PO-2026-0015,"October 22, 2026",Metro Commercial Supplies,IT Equipment,SSD Drive,75,4319.54,323965.5,25-10-2026,25-10-2026,Net 15,S. Iyer,West,0,On Time,1,October 2026
+PO-2026-0016,"May 10, 2026",Kinetic Tools & Hardware,Maintenance,Bearing Set,100,968.3,96830,17-05-2026,17-05-2026,Net 15,P. Singh,North,0,On Time,1,May 2026
+PO-2026-0017,"April 8, 2026",InstaPro Materials,Raw Materials,Aluminium Sheet,100,184.85,18485,26-04-2026,26-04-2026,Net 15,N. Verma,West,0,On Time,1,April 2026
+PO-2026-0018,"May 27, 2026",Horizon Safety Products,Safety,Safety Shoes,50,1275.86,63793,01-06-2026,04-06-2026,Net 30,A. Sharma,East,3,Late,0,May 2026
+PO-2026-0019,"May 31, 2026",Delta Packaging Co.,Packaging,Corrugated Box,100,31.76,3176,05-06-2026,10-06-2026,Net 30,A. Sharma,West,5,Late,0,May 2026
+PO-2026-0020,"June 9, 2026",Metro Commercial Supplies,Maintenance,Industrial Lubricant,100,742.52,74252,16-06-2026,15-06-2026,Advance 50%,K. Das,West,0,On Time,1,June 2026
+PO-2026-0021,"April 23, 2026",Kinetic Tools & Hardware,Safety,Safety Shoes,25,1327.4,33185,26-04-2026,26-04-2026,Net 15,K. Das,South,0,On Time,1,April 2026
+PO-2026-0022,"June 18, 2026",FastTrack Components,Raw Materials,PVC Granules,25,120.79,3019.75,21-06-2026,21-06-2026,Net 30,P. Singh,North,0,On Time,1,June 2026
+PO-2026-0023,"January 22, 2026",Delta Packaging Co.,Packaging,Packing Tape,40,27.08,1083.2,09-02-2026,08-02-2026,Net 30,N. Verma,East,0,On Time,1,January 2026
+PO-2026-0024,"October 31, 2026",FastTrack Components,Raw Materials,PVC Granules,40,118.7,4748,03-11-2026,03-11-2026,Due on Receipt,S. Iyer,South,0,On Time,1,October 2026
+PO-2026-0025,"August 21, 2026",Kinetic Tools & Hardware,Maintenance,Air Filter,500,559.11,279555,31-08-2026,01-09-2026,Net 30,A. Sharma,West,1,Late,0,August 2026
+PO-2026-0026,"August 11, 2026",FastTrack Components,IT Equipment,Wireless Keyboard,250,787.06,196765,01-09-2026,01-09-2026,Net 45,R. Mehta,East,0,On Time,1,August 2026
+PO-2026-0027,"September 30, 2026",FastTrack Components,IT Equipment,Optical Mouse,250,393.37,98342.5,10-10-2026,10-10-2026,Net 30,S. Iyer,West,0,On Time,1,September 2026
+PO-2026-0028,"June 22, 2026",FastTrack Components,Raw Materials,PVC Granules,25,114.28,2857,25-06-2026,25-06-2026,Advance 50%,N. Verma,South,0,On Time,1,June 2026
+PO-2026-0029,"February 20, 2026",Alpha Industrial Supplies,Raw Materials,Copper Wire,75,270.13,20259.75,02-03-2026,02-03-2026,Advance 50%,K. Das,East,0,On Time,1,February 2026
+PO-2026-0030,"February 22, 2026",BrightSource Traders,Office Supplies,Desk Organizer,40,306.72,12268.8,15-03-2026,14-03-2026,Net 30,K. Das,East,0,On Time,1,February 2026
+PO-2026-0031,"May 24, 2026",InstaPro Materials,Raw Materials,PVC Granules,500,113.18,56590,07-06-2026,07-06-2026,Net 15,S. Iyer,South,0,On Time,1,May 2026
+PO-2026-0032,"May 9, 2026",Metro Commercial Supplies,Raw Materials,PVC Granules,25,126.56,3164,14-05-2026,14-05-2026,Net 45,S. Iyer,North,0,On Time,1,May 2026
+PO-2026-0033,"July 11, 2026",Horizon Safety Products,Safety,Safety Helmet,100,408.06,40806,18-07-2026,17-07-2026,Net 15,K. Das,West,0,On Time,1,July 2026
+PO-2026-0034,"August 26, 2026",Alpha Industrial Supplies,Raw Materials,Mild Steel Rod,500,91.86,45930,31-08-2026,30-08-2026,Advance 50%,N. Verma,North,0,On Time,1,August 2026
+PO-2026-0035,"September 7, 2026",FastTrack Components,Raw Materials,Copper Wire,100,303.37,30337,14-09-2026,14-09-2026,Advance 50%,S. Iyer,North,0,On Time,1,September 2026
+PO-2026-0036,"September 4, 2026",BrightSource Traders,Packaging,Packing Tape,300,26.62,7986,22-09-2026,21-09-2026,Net 45,P. Singh,West,0,On Time,1,September 2026
+PO-2026-0037,"April 11, 2026",BrightSource Traders,Office Supplies,Ball Pen Box,100,173.44,17344,16-04-2026,16-04-2026,Net 30,S. Iyer,East,0,On Time,1,April 2026
+PO-2026-0038,"March 31, 2026",Horizon Safety Products,Safety,Safety Shoes,50,1318.9,65945,18-04-2026,17-04-2026,Net 30,N. Verma,South,0,On Time,1,March 2026
+PO-2026-0039,"August 5, 2026",InstaPro Materials,Packaging,Stretch Film,200,210.21,42042,19-08-2026,17-08-2026,Net 30,R. Mehta,North,0,On Time,1,August 2026
+PO-2026-0040,"May 31, 2026",Jupiter Electronics,IT Equipment,SSD Drive,300,4294.05,1288215,18-06-2026,17-06-2026,Net 45,A. Sharma,South,0,On Time,1,May 2026
+PO-2026-0041,"August 5, 2026",Kinetic Tools & Hardware,Safety,Reflective Jacket,50,585.55,29277.5,08-08-2026,09-08-2026,Net 30,K. Das,East,1,Late,0,August 2026
+PO-2026-0042,"May 24, 2026",Metro Commercial Supplies,Office Supplies,Printer Cartridge,75,1369.86,102739.5,31-05-2026,31-05-2026,Net 45,A. Sharma,East,0,On Time,1,May 2026
+PO-2026-0043,"August 11, 2026",Alpha Industrial Supplies,Maintenance,Bearing Set,20,898.09,17961.8,25-08-2026,30-08-2026,Advance 50%,A. Sharma,North,5,Late,0,August 2026
+PO-2026-0044,"May 21, 2026",Jupiter Electronics,IT Equipment,Optical Mouse,40,429.25,17170,28-05-2026,28-05-2026,Net 30,K. Das,East,0,On Time,1,May 2026
+PO-2026-0045,"May 25, 2026",Global Maintenance Hub,Maintenance,Industrial Lubricant,300,666.98,200094,08-06-2026,08-06-2026,Due on Receipt,K. Das,East,0,On Time,1,May 2026
+PO-2026-0046,"May 6, 2026",CoreTech Distributors,Office Supplies,Desk Organizer,20,304.17,6083.4,11-05-2026,11-05-2026,Net 45,S. Iyer,West,0,On Time,1,May 2026
+PO-2026-0047,"April 27, 2026",Metro Commercial Supplies,IT Equipment,Wireless Keyboard,500,912.77,456385,30-04-2026,28-04-2026,Net 30,A. Sharma,North,0,On Time,1,April 2026
+PO-2026-0048,"February 23, 2026",InstaPro Materials,Packaging,Corrugated Box,100,35.03,3503,13-03-2026,13-03-2026,Due on Receipt,K. Das,West,0,On Time,1,February 2026
+PO-2026-0049,"May 2, 2026",BrightSource Traders,Office Supplies,Desk Organizer,25,278.93,6973.25,12-05-2026,10-05-2026,Due on Receipt,K. Das,East,0,On Time,1,May 2026
+PO-2026-0050,"July 31, 2026",Global Maintenance Hub,Maintenance,Industrial Lubricant,100,671.57,67157,07-08-2026,07-08-2026,Due on Receipt,P. Singh,West,0,On Time,1,July 2026
+PO-2026-0051,"January 10, 2026",Global Maintenance Hub,Maintenance,Bearing Set,300,953.25,285975,24-01-2026,26-01-2026,Net 30,A. Sharma,South,2,Late,0,January 2026
+PO-2026-0052,"April 8, 2026",Jupiter Electronics,IT Equipment,Wireless Keyboard,10,877.3,8773,13-04-2026,13-04-2026,Net 45,S. Iyer,East,0,On Time,1,April 2026
+PO-2026-0053,"January 23, 2026",InstaPro Materials,Packaging,Corrugated Box,200,34.65,6930,28-01-2026,02-02-2026,Net 30,A. Sharma,West,5,Late,0,January 2026
+PO-2026-0054,"April 5, 2026",Horizon Safety Products,Safety,Reflective Jacket,20,538.74,10774.8,19-04-2026,18-04-2026,Net 30,N. Verma,North,0,On Time,1,April 2026
+PO-2026-0055,"August 10, 2026",Global Maintenance Hub,Maintenance,Bearing Set,200,936.97,187394,17-08-2026,22-08-2026,Advance 50%,K. Das,West,5,Late,0,August 2026
+PO-2026-0056,"April 8, 2026",Alpha Industrial Supplies,Maintenance,Bearing Set,100,971.73,97173,18-04-2026,17-04-2026,Net 30,A. Sharma,West,0,On Time,1,April 2026
+PO-2026-0057,"April 16, 2026",Kinetic Tools & Hardware,Safety,Safety Shoes,250,1316.86,329215,23-04-2026,21-04-2026,Net 30,S. Iyer,South,0,On Time,1,April 2026
+PO-2026-0058,"April 21, 2026",Horizon Safety Products,Safety,Reflective Jacket,20,585.69,11713.8,26-04-2026,26-04-2026,Net 45,N. Verma,West,0,On Time,1,April 2026
+PO-2026-0059,"June 4, 2026",Evergreen Office Solutions,Safety,Safety Shoes,150,1207.96,181194,07-06-2026,07-06-2026,Net 30,S. Iyer,South,0,On Time,1,June 2026
+PO-2026-0060,"February 15, 2026",BrightSource Traders,Office Supplies,Desk Organizer,50,297.39,14869.5,25-02-2026,25-02-2026,Advance 50%,A. Sharma,South,0,On Time,1,February 2026
+PO-2026-0061,"February 17, 2026",Alpha Industrial Supplies,Maintenance,Welding Electrode,20,139.75,2795,03-03-2026,03-03-2026,Net 30,K. Das,South,0,On Time,1,February 2026
+PO-2026-0062,"March 19, 2026",Horizon Safety Products,Safety,Safety Shoes,75,1245.36,93402,02-04-2026,02-04-2026,Net 45,K. Das,East,0,On Time,1,March 2026
+PO-2026-0063,"October 21, 2026",Global Maintenance Hub,Maintenance,Bearing Set,100,928.75,92875,28-10-2026,28-10-2026,Net 30,R. Mehta,South,0,On Time,1,October 2026
+PO-2026-0064,"July 31, 2026",BrightSource Traders,Office Supplies,A4 Paper Ream,75,224.01,16800.75,07-08-2026,07-08-2026,Net 30,K. Das,South,0,On Time,1,July 2026
+PO-2026-0065,"August 24, 2026",Global Maintenance Hub,Raw Materials,Aluminium Sheet,20,180.44,3608.8,03-09-2026,03-09-2026,Due on Receipt,S. Iyer,North,0,On Time,1,August 2026
+PO-2026-0066,"July 17, 2026",CoreTech Distributors,Office Supplies,A4 Paper Ream,50,222.85,11142.5,27-07-2026,27-07-2026,Advance 50%,A. Sharma,East,0,On Time,1,July 2026
+PO-2026-0067,"August 17, 2026",Alpha Industrial Supplies,Raw Materials,PVC Granules,500,109.23,54615,07-09-2026,14-09-2026,Net 30,K. Das,East,7,Late,0,August 2026
+PO-2026-0068,"July 22, 2026",Jupiter Electronics,IT Equipment,Optical Mouse,100,393.99,39399,29-07-2026,29-07-2026,Net 30,P. Singh,West,0,On Time,1,July 2026
+PO-2026-0069,"February 16, 2026",FastTrack Components,Raw Materials,PVC Granules,150,116.41,17461.5,26-02-2026,28-02-2026,Net 30,K. Das,South,2,Late,0,February 2026
+PO-2026-0070,"May 18, 2026",FastTrack Components,Raw Materials,Copper Wire,500,309.64,154820,25-05-2026,25-05-2026,Net 45,A. Sharma,North,0,On Time,1,May 2026
+PO-2026-0071,"April 4, 2026",Global Maintenance Hub,Raw Materials,Mild Steel Rod,20,94.01,1880.2,11-04-2026,25-04-2026,Net 30,P. Singh,East,14,Late,0,April 2026
+PO-2026-0072,"September 24, 2026",Metro Commercial Supplies,Safety,Reflective Jacket,200,609.58,121916,29-09-2026,29-09-2026,Advance 50%,P. Singh,South,0,On Time,1,September 2026
+PO-2026-0073,"August 25, 2026",Global Maintenance Hub,Raw Materials,Aluminium Sheet,100,182.87,18287,08-09-2026,13-09-2026,Net 30,A. Sharma,North,5,Late,0,August 2026
+PO-2026-0074,"April 14, 2026",Delta Packaging Co.,Packaging,Stretch Film,40,217.72,8708.8,24-04-2026,24-04-2026,Net 45,R. Mehta,West,0,On Time,1,April 2026
+PO-2026-0075,"October 16, 2026",BrightSource Traders,Office Supplies,A4 Paper Ream,100,233.33,23333,21-10-2026,21-10-2026,Net 45,K. Das,West,0,On Time,1,October 2026
+PO-2026-0076,"May 3, 2026",Global Maintenance Hub,Raw Materials,Aluminium Sheet,200,187.72,37544,08-05-2026,08-05-2026,Net 30,N. Verma,West,0,On Time,1,May 2026
+PO-2026-0077,"June 6, 2026",FastTrack Components,IT Equipment,Wireless Keyboard,40,873.57,34942.8,16-06-2026,16-06-2026,Net 30,S. Iyer,West,0,On Time,1,June 2026
+PO-2026-0078,"February 7, 2026",BrightSource Traders,Packaging,Packing Tape,40,27.44,1097.6,14-02-2026,14-02-2026,Due on Receipt,K. Das,South,0,On Time,1,February 2026
+PO-2026-0079,"April 14, 2026",Horizon Safety Products,Safety,Safety Shoes,250,1277.29,319322.5,28-04-2026,27-04-2026,Net 30,N. Verma,East,0,On Time,1,April 2026
+PO-2026-0080,"January 29, 2026",Global Maintenance Hub,Raw Materials,Copper Wire,20,319.73,6394.6,16-02-2026,17-02-2026,Net 30,R. Mehta,South,1,Late,0,January 2026
+PO-2026-0081,"January 1, 2026",BrightSource Traders,Office Supplies,A4 Paper Ream,250,253.54,63385,08-01-2026,08-01-2026,Advance 50%,S. Iyer,South,0,On Time,1,January 2026
+PO-2026-0082,"September 1, 2026",Delta Packaging Co.,Packaging,Stretch Film,100,207.55,20755,19-09-2026,19-09-2026,Net 45,A. Sharma,West,0,On Time,1,September 2026
+PO-2026-0083,"June 28, 2026",CoreTech Distributors,Office Supplies,Ball Pen Box,40,164.92,6596.8,01-07-2026,30-06-2026,Net 30,R. Mehta,West,0,On Time,1,June 2026
+PO-2026-0084,"March 25, 2026",CoreTech Distributors,IT Equipment,Network Switch,75,2757.95,206846.25,04-04-2026,04-04-2026,Net 30,A. Sharma,West,0,On Time,1,March 2026
+PO-2026-0085,"July 30, 2026",Alpha Industrial Supplies,Raw Materials,Copper Wire,50,314.02,15701,06-08-2026,06-08-2026,Net 30,P. Singh,East,0,On Time,1,July 2026
+PO-2026-0086,"April 23, 2026",Global Maintenance Hub,Raw Materials,PVC Granules,50,116.34,5817,03-05-2026,03-05-2026,Advance 50%,P. Singh,West,0,On Time,1,April 2026
+PO-2026-0087,"June 11, 2026",Delta Packaging Co.,Packaging,Stretch Film,50,210.58,10529,14-06-2026,14-06-2026,Net 45,S. Iyer,West,0,On Time,1,June 2026
+PO-2026-0088,"March 8, 2026",BrightSource Traders,Office Supplies,A4 Paper Ream,250,242.67,60667.5,18-03-2026,17-03-2026,Due on Receipt,K. Das,East,0,On Time,1,March 2026
+PO-2026-0089,"July 1, 2026",Metro Commercial Supplies,IT Equipment,Wireless Keyboard,25,923.74,23093.5,04-07-2026,04-07-2026,Net 15,S. Iyer,East,0,On Time,1,July 2026
+PO-2026-0090,"January 2, 2026",Global Maintenance Hub,Raw Materials,Mild Steel Rod,300,91.56,27468,12-01-2026,11-01-2026,Net 30,N. Verma,West,0,On Time,1,January 2026
+PO-2026-0091,"September 13, 2026",Horizon Safety Products,Safety,Protective Gloves,100,90.88,9088,04-10-2026,04-10-2026,Advance 50%,P. Singh,South,0,On Time,1,September 2026
+PO-2026-0092,"April 25, 2026",FastTrack Components,IT Equipment,Wireless Keyboard,75,828.69,62151.75,09-05-2026,09-05-2026,Net 30,K. Das,East,0,On Time,1,April 2026
+PO-2026-0093,"January 29, 2026",Evergreen Office Solutions,Safety,Protective Gloves,25,87.87,2196.75,08-02-2026,07-02-2026,Net 30,R. Mehta,South,0,On Time,1,January 2026
+PO-2026-0094,"May 14, 2026",BrightSource Traders,Office Supplies,Ball Pen Box,150,173.76,26064,21-05-2026,21-05-2026,Net 30,A. Sharma,South,0,On Time,1,May 2026
+PO-2026-0095,"February 15, 2026",Evergreen Office Solutions,Safety,Protective Gloves,10,95.01,950.1,20-02-2026,20-02-2026,Net 30,P. Singh,West,0,On Time,1,February 2026
+PO-2026-0096,"August 20, 2026",Kinetic Tools & Hardware,Maintenance,Welding Electrode,100,149.15,14915,30-08-2026,28-08-2026,Net 45,A. Sharma,South,0,On Time,1,August 2026
+PO-2026-0097,"August 15, 2026",Alpha Industrial Supplies,Maintenance,Welding Electrode,250,137.33,34332.5,25-08-2026,25-08-2026,Net 30,S. Iyer,East,0,On Time,1,August 2026
+PO-2026-0098,"October 18, 2026",Global Maintenance Hub,Maintenance,Welding Electrode,200,140.55,28110,01-11-2026,01-11-2026,Net 30,P. Singh,North,0,On Time,1,October 2026
+PO-2026-0099,"January 17, 2026",Alpha Industrial Supplies,Raw Materials,Aluminium Sheet,500,164.25,82125,27-01-2026,03-02-2026,Advance 50%,S. Iyer,South,7,Late,0,January 2026
+PO-2026-0100,"January 25, 2026",Horizon Safety Products,Safety,Reflective Jacket,300,565.65,169695,04-02-2026,04-02-2026,Net 45,R. Mehta,West,0,On Time,1,January 2026
+PO-2026-0101,"March 27, 2026",Metro Commercial Supplies,Packaging,Corrugated Box,300,36.78,11034,17-04-2026,20-04-2026,Advance 50%,P. Singh,South,3,Late,0,March 2026
+PO-2026-0102,"January 14, 2026",Global Maintenance Hub,Maintenance,Industrial Lubricant,100,679,67900,19-01-2026,19-01-2026,Net 45,R. Mehta,East,0,On Time,1,January 2026
+PO-2026-0103,"January 4, 2026",Evergreen Office Solutions,Office Supplies,Ball Pen Box,200,183.26,36652,22-01-2026,22-01-2026,Net 15,R. Mehta,South,0,On Time,1,January 2026
+PO-2026-0104,"May 21, 2026",Alpha Industrial Supplies,Raw Materials,Aluminium Sheet,50,163.17,8158.5,11-06-2026,11-06-2026,Net 15,A. Sharma,North,0,On Time,1,May 2026
+PO-2026-0105,"September 29, 2026",Alpha Industrial Supplies,Maintenance,Industrial Lubricant,250,595.09,148772.5,13-10-2026,13-10-2026,Net 30,K. Das,South,0,On Time,1,September 2026
+PO-2026-0106,"October 20, 2026",Delta Packaging Co.,Packaging,Bubble Wrap Roll,10,149.89,1498.9,23-10-2026,26-10-2026,Net 30,N. Verma,West,3,Late,0,October 2026
+PO-2026-0107,"July 17, 2026",Metro Commercial Supplies,Maintenance,Industrial Lubricant,500,730.68,365340,04-08-2026,11-08-2026,Net 15,N. Verma,North,7,Late,0,July 2026
+PO-2026-0108,"August 31, 2026",Horizon Safety Products,Safety,Safety Helmet,75,441.2,33090,05-09-2026,05-09-2026,Net 30,P. Singh,West,0,On Time,1,August 2026
+PO-2026-0109,"February 23, 2026",Delta Packaging Co.,Packaging,Corrugated Box,500,34.67,17335,09-03-2026,08-03-2026,Net 30,S. Iyer,East,0,On Time,1,February 2026
+PO-2026-0110,"April 8, 2026",Alpha Industrial Supplies,Maintenance,Bearing Set,75,868.32,65124,15-04-2026,15-04-2026,Net 15,R. Mehta,West,0,On Time,1,April 2026
+PO-2026-0111,"January 25, 2026",Alpha Industrial Supplies,Raw Materials,PVC Granules,100,109.48,10948,01-02-2026,31-01-2026,Net 30,K. Das,North,0,On Time,1,January 2026
+PO-2026-0112,"March 22, 2026",CoreTech Distributors,IT Equipment,SSD Drive,20,3906.25,78125,09-04-2026,07-04-2026,Net 30,R. Mehta,West,0,On Time,1,March 2026
+PO-2026-0113,"September 19, 2026",Global Maintenance Hub,Maintenance,Industrial Lubricant,75,675.08,50631,24-09-2026,24-09-2026,Net 30,S. Iyer,South,0,On Time,1,September 2026
+PO-2026-0114,"July 7, 2026",BrightSource Traders,Office Supplies,Printer Cartridge,25,1206.42,30160.5,25-07-2026,25-07-2026,Advance 50%,R. Mehta,West,0,On Time,1,July 2026
+PO-2026-0115,"February 8, 2026",Delta Packaging Co.,Packaging,Bubble Wrap Roll,25,162.47,4061.75,18-02-2026,18-02-2026,Net 45,A. Sharma,North,0,On Time,1,February 2026
+PO-2026-0116,"July 7, 2026",Horizon Safety Products,Safety,Safety Shoes,10,1290.02,12900.2,21-07-2026,21-07-2026,Net 15,A. Sharma,West,0,On Time,1,July 2026
+PO-2026-0117,"March 1, 2026",Jupiter Electronics,IT Equipment,SSD Drive,25,4489.65,112241.25,06-03-2026,04-03-2026,Net 30,N. Verma,South,0,On Time,1,March 2026
+PO-2026-0118,"January 22, 2026",InstaPro Materials,Raw Materials,Aluminium Sheet,100,194.93,19493,25-01-2026,08-02-2026,Due on Receipt,N. Verma,East,14,Late,0,January 2026
+PO-2026-0119,"January 7, 2026",BrightSource Traders,Office Supplies,Desk Organizer,20,297.69,5953.8,21-01-2026,21-01-2026,Net 30,R. Mehta,North,0,On Time,1,January 2026
+PO-2026-0120,"February 8, 2026",Metro Commercial Supplies,Office Supplies,A4 Paper Ream,75,270.83,20312.25,26-02-2026,25-02-2026,Net 45,N. Verma,South,0,On Time,1,February 2026
+PO-2026-0121,"August 24, 2026",BrightSource Traders,Office Supplies,A4 Paper Ream,10,235.46,2354.6,11-09-2026,18-09-2026,Net 30,P. Singh,North,7,Late,0,August 2026
+PO-2026-0122,"January 15, 2026",Delta Packaging Co.,Packaging,Bubble Wrap Roll,150,161.46,24219,20-01-2026,27-01-2026,Net 30,N. Verma,West,7,Late,0,January 2026
+PO-2026-0123,"May 25, 2026",Global Maintenance Hub,Raw Materials,Mild Steel Rod,20,92.04,1840.8,04-06-2026,03-06-2026,Net 30,N. Verma,South,0,On Time,1,May 2026
+PO-2026-0124,"January 15, 2026",Horizon Safety Products,Safety,Protective Gloves,75,92.76,6957,20-01-2026,20-01-2026,Net 30,K. Das,West,0,On Time,1,January 2026
+PO-2026-0125,"April 27, 2026",FastTrack Components,Raw Materials,Mild Steel Rod,100,92.4,9240,02-05-2026,02-05-2026,Net 30,K. Das,West,0,On Time,1,April 2026
+PO-2026-0126,"October 16, 2026",Horizon Safety Products,Safety,Safety Helmet,500,426.96,213480,03-11-2026,02-11-2026,Net 15,N. Verma,North,0,On Time,1,October 2026
+PO-2026-0127,"March 27, 2026",Global Maintenance Hub,Maintenance,Air Filter,40,544.66,21786.4,17-04-2026,17-04-2026,Advance 50%,K. Das,North,0,On Time,1,March 2026
+PO-2026-0128,"April 13, 2026",Jupiter Electronics,IT Equipment,Optical Mouse,25,397.36,9934,23-04-2026,22-04-2026,Net 30,N. Verma,North,0,On Time,1,April 2026
+PO-2026-0129,"May 3, 2026",Metro Commercial Supplies,Maintenance,Welding Electrode,10,163.77,1637.7,21-05-2026,20-05-2026,Net 30,P. Singh,East,0,On Time,1,May 2026
+PO-2026-0130,"January 22, 2026",Alpha Industrial Supplies,Maintenance,Air Filter,75,492.19,36914.25,01-02-2026,31-01-2026,Net 15,K. Das,West,0,On Time,1,January 2026
+PO-2026-0131,"October 28, 2026",CoreTech Distributors,IT Equipment,Wireless Keyboard,100,803.79,80379,11-11-2026,11-11-2026,Net 15,N. Verma,South,0,On Time,1,October 2026
+PO-2026-0132,"February 6, 2026",Alpha Industrial Supplies,Raw Materials,Mild Steel Rod,500,79.4,39700,27-02-2026,27-02-2026,Net 45,S. Iyer,South,0,On Time,1,February 2026
+PO-2026-0133,"August 1, 2026",Alpha Industrial Supplies,Raw Materials,Copper Wire,150,284.3,42645,08-08-2026,06-08-2026,Net 15,A. Sharma,East,0,On Time,1,August 2026
+PO-2026-0134,"April 27, 2026",Global Maintenance Hub,Raw Materials,Mild Steel Rod,50,97.62,4881,07-05-2026,06-05-2026,Net 45,P. Singh,East,0,On Time,1,April 2026
+PO-2026-0135,"September 25, 2026",Delta Packaging Co.,Packaging,Corrugated Box,50,34.46,1723,30-09-2026,30-09-2026,Net 45,R. Mehta,West,0,On Time,1,September 2026
+PO-2026-0136,"October 20, 2026",Evergreen Office Solutions,Safety,Safety Shoes,250,1221.95,305487.5,30-10-2026,29-10-2026,Net 30,A. Sharma,West,0,On Time,1,October 2026
+PO-2026-0137,"January 28, 2026",Global Maintenance Hub,Raw Materials,Aluminium Sheet,40,177.73,7109.2,11-02-2026,09-02-2026,Net 30,P. Singh,South,0,On Time,1,January 2026
+PO-2026-0138,"April 3, 2026",Alpha Industrial Supplies,Maintenance,Air Filter,50,506.81,25340.5,21-04-2026,21-04-2026,Net 45,A. Sharma,North,0,On Time,1,April 2026
+PO-2026-0139,"May 1, 2026",BrightSource Traders,Packaging,Packing Tape,100,26.98,2698,15-05-2026,15-05-2026,Advance 50%,K. Das,West,0,On Time,1,May 2026
+PO-2026-0140,"May 10, 2026",Global Maintenance Hub,Raw Materials,Mild Steel Rod,20,85.62,1712.4,15-05-2026,15-05-2026,Net 30,S. Iyer,North,0,On Time,1,May 2026
+PO-2026-0141,"June 28, 2026",Alpha Industrial Supplies,Raw Materials,Aluminium Sheet,10,173.69,1736.9,16-07-2026,16-07-2026,Net 30,N. Verma,South,0,On Time,1,June 2026
+PO-2026-0142,"October 28, 2026",BrightSource Traders,Packaging,Bubble Wrap Roll,25,158.7,3967.5,18-11-2026,18-11-2026,Net 30,S. Iyer,West,0,On Time,1,October 2026
+PO-2026-0143,"June 24, 2026",CoreTech Distributors,IT Equipment,Optical Mouse,150,373.2,55980,04-07-2026,04-07-2026,Net 15,A. Sharma,South,0,On Time,1,June 2026
+PO-2026-0144,"October 14, 2026",Kinetic Tools & Hardware,Maintenance,Welding Electrode,150,163,24450,21-10-2026,21-10-2026,Net 45,R. Mehta,West,0,On Time,1,October 2026
+PO-2026-0145,"June 18, 2026",Alpha Industrial Supplies,Raw Materials,Aluminium Sheet,500,170.62,85310,25-06-2026,25-06-2026,Net 45,N. Verma,South,0,On Time,1,June 2026
+PO-2026-0146,"October 6, 2026",Evergreen Office Solutions,Safety,Protective Gloves,75,93.98,7048.5,20-10-2026,20-10-2026,Net 15,A. Sharma,West,0,On Time,1,October 2026
+PO-2026-0147,"April 3, 2026",Global Maintenance Hub,Maintenance,Industrial Lubricant,75,668.87,50165.25,08-04-2026,08-04-2026,Net 45,R. Mehta,South,0,On Time,1,April 2026
+PO-2026-0148,"October 9, 2026",FastTrack Components,Raw Materials,Aluminium Sheet,500,175.32,87660,27-10-2026,03-11-2026,Net 15,S. Iyer,South,7,Late,0,October 2026
+PO-2026-0149,"August 16, 2026",Global Maintenance Hub,Maintenance,Air Filter,100,535.5,53550,30-08-2026,31-08-2026,Net 30,S. Iyer,West,1,Late,0,August 2026
+PO-2026-0150,"February 20, 2026",Metro Commercial Supplies,IT Equipment,Network Switch,20,3095.5,61910,13-03-2026,13-03-2026,Net 30,S. Iyer,West,0,On Time,1,February 2026
+PO-2026-0151,"August 27, 2026",Horizon Safety Products,Safety,Safety Helmet,100,415.37,41537,10-09-2026,08-09-2026,Advance 50%,K. Das,East,0,On Time,1,August 2026
+PO-2026-0152,"February 8, 2026",BrightSource Traders,Packaging,Bubble Wrap Roll,75,157.03,11777.25,22-02-2026,22-02-2026,Net 30,N. Verma,West,0,On Time,1,February 2026
+PO-2026-0153,"June 21, 2026",FastTrack Components,Raw Materials,Mild Steel Rod,10,92.97,929.7,01-07-2026,30-06-2026,Net 30,A. Sharma,East,0,On Time,1,June 2026
+PO-2026-0154,"May 1, 2026",Horizon Safety Products,Safety,Protective Gloves,250,97.17,24292.5,19-05-2026,19-05-2026,Advance 50%,R. Mehta,West,0,On Time,1,May 2026
+PO-2026-0155,"June 16, 2026",Jupiter Electronics,IT Equipment,SSD Drive,150,4411.6,661740,23-06-2026,23-06-2026,Net 45,R. Mehta,North,0,On Time,1,June 2026
+PO-2026-0156,"October 20, 2026",CoreTech Distributors,IT Equipment,Optical Mouse,100,362.95,36295,30-10-2026,30-10-2026,Net 30,S. Iyer,North,0,On Time,1,October 2026
+PO-2026-0157,"October 18, 2026",FastTrack Components,IT Equipment,SSD Drive,100,4083.98,408398,25-10-2026,25-10-2026,Net 30,K. Das,East,0,On Time,1,October 2026
+PO-2026-0158,"October 15, 2026",Global Maintenance Hub,Raw Materials,Mild Steel Rod,40,98.66,3946.4,18-10-2026,17-10-2026,Net 30,A. Sharma,East,0,On Time,1,October 2026
+PO-2026-0159,"July 15, 2026",Delta Packaging Co.,Packaging,Stretch Film,75,207.33,15549.75,18-07-2026,18-07-2026,Net 30,P. Singh,South,0,On Time,1,July 2026
+PO-2026-0160,"May 10, 2026",CoreTech Distributors,Office Supplies,Ball Pen Box,500,178.52,89260,24-05-2026,23-05-2026,Net 30,K. Das,West,0,On Time,1,May 2026
+PO-2026-0161,"October 14, 2026",Alpha Industrial Supplies,Raw Materials,Aluminium Sheet,200,170.67,34134,21-10-2026,21-10-2026,Net 30,N. Verma,East,0,On Time,1,October 2026
+PO-2026-0162,"April 25, 2026",Metro Commercial Supplies,Maintenance,Welding Electrode,25,148.53,3713.25,16-05-2026,21-05-2026,Advance 50%,S. Iyer,West,5,Late,0,April 2026
+PO-2026-0163,"August 19, 2026",Horizon Safety Products,Safety,Protective Gloves,250,97.23,24307.5,24-08-2026,24-08-2026,Net 30,S. Iyer,South,0,On Time,1,August 2026
+PO-2026-0164,"September 6, 2026",Evergreen Office Solutions,Safety,Safety Shoes,100,1335.38,133538,13-09-2026,13-09-2026,Net 45,K. Das,East,0,On Time,1,September 2026
+PO-2026-0165,"April 11, 2026",Jupiter Electronics,IT Equipment,Network Switch,50,2718.82,135941,21-04-2026,21-04-2026,Net 30,K. Das,South,0,On Time,1,April 2026
+PO-2026-0166,"January 14, 2026",BrightSource Traders,Office Supplies,Desk Organizer,20,303.04,6060.8,21-01-2026,21-01-2026,Net 30,N. Verma,South,0,On Time,1,January 2026
+PO-2026-0167,"October 8, 2026",Horizon Safety Products,Safety,Safety Helmet,75,440.97,33072.75,13-10-2026,12-10-2026,Net 30,P. Singh,North,0,On Time,1,October 2026
+PO-2026-0168,"April 27, 2026",Jupiter Electronics,IT Equipment,Wireless Keyboard,20,838.17,16763.4,07-05-2026,07-05-2026,Net 15,N. Verma,West,0,On Time,1,April 2026
+PO-2026-0169,"January 31, 2026",BrightSource Traders,Packaging,Corrugated Box,75,31.05,2328.75,10-02-2026,10-02-2026,Net 45,P. Singh,East,0,On Time,1,January 2026
+PO-2026-0170,"September 23, 2026",Alpha Industrial Supplies,Raw Materials,Mild Steel Rod,40,85.46,3418.4,03-10-2026,03-10-2026,Net 30,P. Singh,North,0,On Time,1,September 2026
+PO-2026-0171,"July 9, 2026",BrightSource Traders,Office Supplies,Desk Organizer,40,308.86,12354.4,19-07-2026,19-07-2026,Net 30,N. Verma,West,0,On Time,1,July 2026
+PO-2026-0172,"August 19, 2026",BrightSource Traders,Packaging,Packing Tape,150,25.58,3837,02-09-2026,02-09-2026,Net 30,P. Singh,West,0,On Time,1,August 2026
+PO-2026-0173,"March 27, 2026",FastTrack Components,Raw Materials,Aluminium Sheet,500,180.22,90110,03-04-2026,03-04-2026,Net 45,S. Iyer,North,0,On Time,1,March 2026
+PO-2026-0174,"August 30, 2026",Delta Packaging Co.,Packaging,Bubble Wrap Roll,100,157.8,15780,04-09-2026,04-09-2026,Net 30,A. Sharma,West,0,On Time,1,August 2026
+PO-2026-0175,"September 13, 2026",Horizon Safety Products,Safety,Safety Helmet,20,410.02,8200.4,20-09-2026,20-09-2026,Net 30,N. Verma,North,0,On Time,1,September 2026
+PO-2026-0176,"April 23, 2026",FastTrack Components,Raw Materials,Mild Steel Rod,500,91.32,45660,07-05-2026,07-05-2026,Net 30,S. Iyer,North,0,On Time,1,April 2026
+PO-2026-0177,"August 20, 2026",Jupiter Electronics,IT Equipment,Optical Mouse,75,425.63,31922.25,07-09-2026,07-09-2026,Net 15,S. Iyer,East,0,On Time,1,August 2026
+PO-2026-0178,"March 28, 2026",BrightSource Traders,Packaging,Corrugated Box,150,33.61,5041.5,31-03-2026,30-03-2026,Net 15,P. Singh,West,0,On Time,1,March 2026
+PO-2026-0179,"August 20, 2026",Alpha Industrial Supplies,Maintenance,Industrial Lubricant,50,611.77,30588.5,03-09-2026,03-09-2026,Net 30,S. Iyer,North,0,On Time,1,August 2026
+PO-2026-0180,"January 8, 2026",Horizon Safety Products,Safety,Reflective Jacket,40,544.05,21762,11-01-2026,09-01-2026,Net 30,A. Sharma,North,0,On Time,1,January 2026
+PO-2026-0181,"February 18, 2026",Evergreen Office Solutions,Safety,Safety Shoes,40,1218.25,48730,11-03-2026,10-03-2026,Net 30,N. Verma,West,0,On Time,1,February 2026
+PO-2026-0182,"September 26, 2026",FastTrack Components,IT Equipment,Optical Mouse,100,386.06,38606,10-10-2026,10-10-2026,Net 15,A. Sharma,West,0,On Time,1,September 2026
+PO-2026-0183,"May 4, 2026",Global Maintenance Hub,Maintenance,Industrial Lubricant,50,671.91,33595.5,25-05-2026,25-05-2026,Net 15,S. Iyer,East,0,On Time,1,May 2026
+PO-2026-0184,"April 29, 2026",Horizon Safety Products,Safety,Protective Gloves,250,94.18,23545,06-05-2026,06-05-2026,Net 30,K. Das,West,0,On Time,1,April 2026
+PO-2026-0185,"May 31, 2026",InstaPro Materials,Raw Materials,Copper Wire,150,321.26,48189,21-06-2026,22-06-2026,Net 30,S. Iyer,North,1,Late,0,May 2026
+PO-2026-0186,"April 5, 2026",InstaPro Materials,Packaging,Bubble Wrap Roll,75,162.46,12184.5,10-04-2026,10-04-2026,Net 45,A. Sharma,West,0,On Time,1,April 2026
+PO-2026-0187,"January 19, 2026",Horizon Safety Products,Safety,Protective Gloves,25,97.25,2431.25,06-02-2026,06-02-2026,Net 30,A. Sharma,West,0,On Time,1,January 2026
+PO-2026-0188,"April 14, 2026",InstaPro Materials,Packaging,Packing Tape,25,28,700,02-05-2026,02-05-2026,Net 45,K. Das,East,0,On Time,1,April 2026
+PO-2026-0189,"April 22, 2026",Horizon Safety Products,Safety,Protective Gloves,200,96.26,19252,06-05-2026,05-05-2026,Net 30,R. Mehta,North,0,On Time,1,April 2026
+PO-2026-0190,"August 31, 2026",Evergreen Office Solutions,Office Supplies,Desk Organizer,250,314.4,78600,10-09-2026,10-09-2026,Net 30,N. Verma,West,0,On Time,1,August 2026
+PO-2026-0191,"August 15, 2026",Jupiter Electronics,IT Equipment,Optical Mouse,25,401,10025,22-08-2026,21-08-2026,Net 30,P. Singh,West,0,On Time,1,August 2026
+PO-2026-0192,"September 11, 2026",BrightSource Traders,Packaging,Stretch Film,75,195.63,14672.25,21-09-2026,21-09-2026,Net 30,K. Das,East,0,On Time,1,September 2026
+PO-2026-0193,"January 30, 2026",Alpha Industrial Supplies,Raw Materials,PVC Granules,500,112.5,56250,09-02-2026,09-02-2026,Net 45,A. Sharma,South,0,On Time,1,January 2026
+PO-2026-0194,"September 8, 2026",Evergreen Office Solutions,Office Supplies,Ball Pen Box,200,173.65,34730,22-09-2026,22-09-2026,Net 45,N. Verma,West,0,On Time,1,September 2026
+PO-2026-0195,"February 16, 2026",BrightSource Traders,Office Supplies,Printer Cartridge,250,1234.94,308735,26-02-2026,26-02-2026,Net 30,S. Iyer,East,0,On Time,1,February 2026
+PO-2026-0196,"July 17, 2026",Alpha Industrial Supplies,Maintenance,Bearing Set,75,822.88,61716,24-07-2026,26-07-2026,Net 30,P. Singh,North,2,Late,0,July 2026
+PO-2026-0197,"February 18, 2026",Jupiter Electronics,IT Equipment,Wireless Keyboard,75,890.35,66776.25,28-02-2026,26-02-2026,Due on Receipt,A. Sharma,West,0,On Time,1,February 2026
+PO-2026-0198,"July 7, 2026",InstaPro Materials,Raw Materials,Mild Steel Rod,50,95.83,4791.5,28-07-2026,28-07-2026,Net 30,R. Mehta,South,0,On Time,1,July 2026
+PO-2026-0199,"August 8, 2026",Alpha Industrial Supplies,Raw Materials,Copper Wire,200,288.82,57764,15-08-2026,15-08-2026,Net 30,N. Verma,West,0,On Time,1,August 2026
+PO-2026-0200,"January 21, 2026",Alpha Industrial Supplies,Maintenance,Bearing Set,100,895.46,89546,28-01-2026,27-01-2026,Net 15,P. Singh,West,0,On Time,1,January 2026
+PO-2026-0201,"June 3, 2026",BrightSource Traders,Packaging,Stretch Film,50,205.16,10258,24-06-2026,24-06-2026,Net 30,A. Sharma,East,0,On Time,1,June 2026
+PO-2026-0202,"June 10, 2026",Delta Packaging Co.,Packaging,Corrugated Box,25,31.89,797.25,15-06-2026,14-06-2026,Net 30,A. Sharma,West,0,On Time,1,June 2026
+PO-2026-0203,"February 12, 2026",BrightSource Traders,Packaging,Packing Tape,20,26.86,537.2,17-02-2026,17-02-2026,Net 30,R. Mehta,South,0,On Time,1,February 2026
+PO-2026-0204,"April 8, 2026",Jupiter Electronics,IT Equipment,Optical Mouse,250,431.11,107777.5,18-04-2026,18-04-2026,Advance 50%,K. Das,West,0,On Time,1,April 2026
+PO-2026-0205,"July 11, 2026",Delta Packaging Co.,Packaging,Stretch Film,200,188.02,37604,29-07-2026,28-07-2026,Net 45,S. Iyer,East,0,On Time,1,July 2026
+PO-2026-0206,"June 17, 2026",Kinetic Tools & Hardware,Safety,Protective Gloves,500,100.01,50005,01-07-2026,01-07-2026,Net 30,N. Verma,North,0,On Time,1,June 2026
+PO-2026-0207,"June 16, 2026",Evergreen Office Solutions,Office Supplies,Printer Cartridge,150,1208.85,181327.5,30-06-2026,02-07-2026,Net 30,N. Verma,West,2,Late,0,June 2026
+PO-2026-0208,"March 13, 2026",InstaPro Materials,Packaging,Corrugated Box,200,36.39,7278,20-03-2026,25-03-2026,Net 30,N. Verma,South,5,Late,0,March 2026
+PO-2026-0209,"September 16, 2026",Jupiter Electronics,IT Equipment,Network Switch,250,2972.43,743107.5,26-09-2026,26-09-2026,Net 45,P. Singh,North,0,On Time,1,September 2026
+PO-2026-0210,"September 3, 2026",FastTrack Components,IT Equipment,Optical Mouse,250,370.14,92535,08-09-2026,08-09-2026,Due on Receipt,S. Iyer,East,0,On Time,1,September 2026
+PO-2026-0211,"June 11, 2026",BrightSource Traders,Packaging,Corrugated Box,25,31.94,798.5,16-06-2026,16-06-2026,Net 30,A. Sharma,West,0,On Time,1,June 2026
+PO-2026-0212,"May 13, 2026",Kinetic Tools & Hardware,Safety,Protective Gloves,500,103.41,51705,20-05-2026,18-05-2026,Net 15,N. Verma,West,0,On Time,1,May 2026
+PO-2026-0213,"August 1, 2026",Metro Commercial Supplies,Packaging,Stretch Film,40,224.85,8994,11-08-2026,11-08-2026,Net 15,A. Sharma,North,0,On Time,1,August 2026
+PO-2026-0214,"March 16, 2026",Evergreen Office Solutions,Safety,Safety Helmet,150,414.1,62115,26-03-2026,25-03-2026,Net 30,P. Singh,East,0,On Time,1,March 2026
+PO-2026-0215,"March 7, 2026",Alpha Industrial Supplies,Raw Materials,PVC Granules,50,112.15,5607.5,28-03-2026,28-03-2026,Net 30,R. Mehta,North,0,On Time,1,March 2026
+PO-2026-0216,"January 21, 2026",CoreTech Distributors,IT Equipment,Network Switch,10,2629.9,26299,28-01-2026,26-01-2026,Advance 50%,A. Sharma,East,0,On Time,1,January 2026
+PO-2026-0217,"April 25, 2026",Alpha Industrial Supplies,Raw Materials,Mild Steel Rod,300,88.09,26427,30-04-2026,30-04-2026,Advance 50%,K. Das,East,0,On Time,1,April 2026
+PO-2026-0218,"March 25, 2026",Evergreen Office Solutions,Office Supplies,Printer Cartridge,10,1310.62,13106.2,01-04-2026,30-03-2026,Net 15,A. Sharma,East,0,On Time,1,March 2026
+PO-2026-0219,"October 2, 2026",Metro Commercial Supplies,Office Supplies,Printer Cartridge,200,1291.57,258314,20-10-2026,19-10-2026,Net 15,K. Das,North,0,On Time,1,October 2026
+PO-2026-0220,"October 13, 2026",Global Maintenance Hub,Raw Materials,Aluminium Sheet,10,193.14,1931.4,23-10-2026,22-10-2026,Net 15,A. Sharma,East,0,On Time,1,October 2026
+PO-2026-0221,"March 9, 2026",InstaPro Materials,Packaging,Packing Tape,250,28.49,7122.5,16-03-2026,21-03-2026,Net 30,K. Das,North,5,Late,0,March 2026
+PO-2026-0222,"February 4, 2026",Delta Packaging Co.,Packaging,Packing Tape,40,27.94,1117.6,18-02-2026,18-02-2026,Net 30,S. Iyer,East,0,On Time,1,February 2026
+PO-2026-0223,"July 20, 2026",FastTrack Components,Raw Materials,Aluminium Sheet,300,190.2,57060,07-08-2026,07-08-2026,Net 30,N. Verma,South,0,On Time,1,July 2026
+PO-2026-0224,"May 27, 2026",Evergreen Office Solutions,Office Supplies,Ball Pen Box,250,179.92,44980,03-06-2026,03-06-2026,Net 30,S. Iyer,East,0,On Time,1,May 2026
+PO-2026-0225,"January 28, 2026",CoreTech Distributors,IT Equipment,SSD Drive,40,3891.89,155675.6,07-02-2026,09-02-2026,Net 30,K. Das,North,2,Late,0,January 2026
+PO-2026-0226,"September 19, 2026",Alpha Industrial Supplies,Raw Materials,PVC Granules,10,106.37,1063.7,24-09-2026,22-09-2026,Net 30,A. Sharma,East,0,On Time,1,September 2026
+PO-2026-0227,"August 25, 2026",CoreTech Distributors,IT Equipment,SSD Drive,75,4165.11,312383.25,12-09-2026,11-09-2026,Advance 50%,A. Sharma,South,0,On Time,1,August 2026
+PO-2026-0228,"July 11, 2026",FastTrack Components,Raw Materials,Aluminium Sheet,75,199.2,14940,18-07-2026,21-07-2026,Net 15,A. Sharma,North,3,Late,0,July 2026
+PO-2026-0229,"July 2, 2026",BrightSource Traders,Office Supplies,Ball Pen Box,250,182.26,45565,23-07-2026,23-07-2026,Net 30,N. Verma,East,0,On Time,1,July 2026
+PO-2026-0230,"April 19, 2026",Evergreen Office Solutions,Safety,Safety Helmet,100,411.55,41155,26-04-2026,24-04-2026,Advance 50%,A. Sharma,East,0,On Time,1,April 2026
+PO-2026-0231,"August 3, 2026",Alpha Industrial Supplies,Maintenance,Industrial Lubricant,10,626.15,6261.5,17-08-2026,17-08-2026,Net 15,N. Verma,West,0,On Time,1,August 2026
+PO-2026-0232,"August 31, 2026",InstaPro Materials,Packaging,Packing Tape,50,29.4,1470,21-09-2026,21-09-2026,Net 30,P. Singh,North,0,On Time,1,August 2026
+PO-2026-0233,"April 28, 2026",Alpha Industrial Supplies,Maintenance,Welding Electrode,20,133.9,2678,08-05-2026,08-05-2026,Advance 50%,K. Das,West,0,On Time,1,April 2026
+PO-2026-0234,"September 25, 2026",Jupiter Electronics,IT Equipment,Wireless Keyboard,40,876.26,35050.4,05-10-2026,05-10-2026,Net 15,A. Sharma,East,0,On Time,1,September 2026
+PO-2026-0235,"October 21, 2026",Delta Packaging Co.,Packaging,Stretch Film,250,198.95,49737.5,04-11-2026,04-11-2026,Advance 50%,N. Verma,West,0,On Time,1,October 2026
+PO-2026-0236,"July 14, 2026",Jupiter Electronics,IT Equipment,Network Switch,250,3146.79,786697.5,01-08-2026,01-08-2026,Net 30,R. Mehta,East,0,On Time,1,July 2026
+PO-2026-0237,"June 16, 2026",Global Maintenance Hub,Raw Materials,PVC Granules,75,120.56,9042,19-06-2026,17-06-2026,Net 30,R. Mehta,West,0,On Time,1,June 2026
+PO-2026-0238,"May 6, 2026",Evergreen Office Solutions,Office Supplies,Ball Pen Box,100,170.27,17027,11-05-2026,11-05-2026,Advance 50%,N. Verma,South,0,On Time,1,May 2026
+PO-2026-0239,"March 8, 2026",FastTrack Components,IT Equipment,Wireless Keyboard,500,831.92,415960,11-03-2026,11-03-2026,Net 15,P. Singh,North,0,On Time,1,March 2026
+PO-2026-0240,"May 2, 2026",FastTrack Components,IT Equipment,Optical Mouse,20,386.16,7723.2,23-05-2026,22-05-2026,Net 45,N. Verma,North,0,On Time,1,May 2026
+PO-2026-0241,"May 6, 2026",Metro Commercial Supplies,Maintenance,Welding Electrode,50,146.6,7330,16-05-2026,16-05-2026,Net 30,K. Das,North,0,On Time,1,May 2026
+PO-2026-0242,"February 11, 2026",Jupiter Electronics,IT Equipment,Network Switch,200,2857.3,571460,25-02-2026,25-02-2026,Net 45,S. Iyer,West,0,On Time,1,February 2026
+PO-2026-0243,"April 2, 2026",Jupiter Electronics,IT Equipment,SSD Drive,100,4299.68,429968,16-04-2026,16-04-2026,Net 30,R. Mehta,East,0,On Time,1,April 2026
+PO-2026-0244,"October 11, 2026",CoreTech Distributors,IT Equipment,SSD Drive,250,4106.63,1026657.5,25-10-2026,25-10-2026,Net 30,R. Mehta,East,0,On Time,1,October 2026
+PO-2026-0245,"May 20, 2026",Delta Packaging Co.,Packaging,Stretch Film,10,206.1,2061,23-05-2026,23-05-2026,Net 15,K. Das,North,0,On Time,1,May 2026
+PO-2026-0246,"April 18, 2026",Metro Commercial Supplies,Packaging,Packing Tape,75,31.44,2358,06-05-2026,06-05-2026,Net 30,A. Sharma,South,0,On Time,1,April 2026
+PO-2026-0247,"July 22, 2026",InstaPro Materials,Packaging,Stretch Film,300,226.32,67896,09-08-2026,09-08-2026,Net 45,N. Verma,East,0,On Time,1,July 2026
+PO-2026-0248,"April 26, 2026",Metro Commercial Supplies,Raw Materials,PVC Granules,10,122.35,1223.5,06-05-2026,06-05-2026,Net 30,P. Singh,East,0,On Time,1,April 2026
+PO-2026-0249,"July 8, 2026",Alpha Industrial Supplies,Raw Materials,Mild Steel Rod,300,85.87,25761,22-07-2026,22-07-2026,Net 15,K. Das,North,0,On Time,1,July 2026
+PO-2026-0250,"June 18, 2026",Delta Packaging Co.,Packaging,Bubble Wrap Roll,40,157.81,6312.4,23-06-2026,24-06-2026,Due on Receipt,R. Mehta,North,1,Late,0,June 2026
+PO-2026-0251,"March 8, 2026",Alpha Industrial Supplies,Maintenance,Welding Electrode,150,138.04,20706,13-03-2026,12-03-2026,Net 45,A. Sharma,West,0,On Time,1,March 2026
+PO-2026-0252,"January 23, 2026",InstaPro Materials,Packaging,Packing Tape,75,29.54,2215.5,26-01-2026,26-01-2026,Net 15,P. Singh,West,0,On Time,1,January 2026
+PO-2026-0253,"June 22, 2026",BrightSource Traders,Packaging,Corrugated Box,150,32.63,4894.5,27-06-2026,27-06-2026,Net 30,R. Mehta,South,0,On Time,1,June 2026
+PO-2026-0254,"October 17, 2026",InstaPro Materials,Raw Materials,Copper Wire,40,327.9,13116,31-10-2026,03-11-2026,Due on Receipt,S. Iyer,East,3,Late,0,October 2026
+PO-2026-0255,"August 21, 2026",FastTrack Components,Raw Materials,Aluminium Sheet,40,193.48,7739.2,26-08-2026,25-08-2026,Net 30,N. Verma,West,0,On Time,1,August 2026
+PO-2026-0256,"January 14, 2026",Global Maintenance Hub,Raw Materials,PVC Granules,75,116.73,8754.75,19-01-2026,19-01-2026,Net 30,N. Verma,North,0,On Time,1,January 2026
+PO-2026-0257,"January 12, 2026",Kinetic Tools & Hardware,Safety,Protective Gloves,75,97.82,7336.5,22-01-2026,21-01-2026,Net 30,A. Sharma,South,0,On Time,1,January 2026
+PO-2026-0258,"April 6, 2026",Jupiter Electronics,IT Equipment,Optical Mouse,100,400.79,40079,24-04-2026,24-04-2026,Net 30,N. Verma,North,0,On Time,1,April 2026
+PO-2026-0259,"May 1, 2026",Alpha Industrial Supplies,Maintenance,Welding Electrode,50,139.13,6956.5,08-05-2026,07-05-2026,Net 30,A. Sharma,South,0,On Time,1,May 2026
+PO-2026-0260,"July 5, 2026",Evergreen Office Solutions,Safety,Safety Shoes,10,1206.14,12061.4,15-07-2026,25-07-2026,Net 45,S. Iyer,North,10,Late,0,July 2026
+PO-2026-0261,"January 24, 2026",Kinetic Tools & Hardware,Maintenance,Industrial Lubricant,200,718.83,143766,31-01-2026,30-01-2026,Net 45,R. Mehta,North,0,On Time,1,January 2026
+PO-2026-0262,"January 28, 2026",Evergreen Office Solutions,Safety,Safety Shoes,250,1236.13,309032.5,07-02-2026,07-02-2026,Net 45,A. Sharma,West,0,On Time,1,January 2026
+PO-2026-0263,"August 17, 2026",Kinetic Tools & Hardware,Maintenance,Bearing Set,200,988.11,197622,27-08-2026,26-08-2026,Net 30,S. Iyer,East,0,On Time,1,August 2026
+PO-2026-0264,"August 4, 2026",Global Maintenance Hub,Raw Materials,Aluminium Sheet,300,189.23,56769,09-08-2026,07-08-2026,Net 15,N. Verma,West,0,On Time,1,August 2026
+PO-2026-0265,"January 21, 2026",FastTrack Components,Raw Materials,PVC Granules,40,115.04,4601.6,26-01-2026,26-01-2026,Advance 50%,K. Das,North,0,On Time,1,January 2026
+PO-2026-0266,"May 18, 2026",Evergreen Office Solutions,Safety,Protective Gloves,10,92.75,927.5,01-06-2026,30-05-2026,Net 30,S. Iyer,East,0,On Time,1,May 2026
+PO-2026-0267,"August 18, 2026",Kinetic Tools & Hardware,Safety,Reflective Jacket,200,556.99,111398,23-08-2026,22-08-2026,Net 30,R. Mehta,East,0,On Time,1,August 2026
+PO-2026-0268,"May 14, 2026",Evergreen Office Solutions,Office Supplies,Printer Cartridge,75,1213.13,90984.75,21-05-2026,20-05-2026,Net 30,A. Sharma,South,0,On Time,1,May 2026
+PO-2026-0269,"May 15, 2026",Global Maintenance Hub,Raw Materials,Copper Wire,250,317.5,79375,02-06-2026,02-06-2026,Net 30,P. Singh,West,0,On Time,1,May 2026
+PO-2026-0270,"June 6, 2026",Kinetic Tools & Hardware,Maintenance,Industrial Lubricant,40,762.98,30519.2,16-06-2026,16-06-2026,Net 15,R. Mehta,West,0,On Time,1,June 2026
+PO-2026-0271,"April 6, 2026",Metro Commercial Supplies,Maintenance,Air Filter,150,569.61,85441.5,20-04-2026,19-04-2026,Net 45,A. Sharma,South,0,On Time,1,April 2026
+PO-2026-0272,"October 28, 2026",Jupiter Electronics,IT Equipment,Network Switch,40,3167.36,126694.4,18-11-2026,16-11-2026,Net 30,P. Singh,East,0,On Time,1,October 2026
+PO-2026-0273,"February 21, 2026",Jupiter Electronics,IT Equipment,Network Switch,50,2999.73,149986.5,24-02-2026,24-02-2026,Due on Receipt,N. Verma,West,0,On Time,1,February 2026
+PO-2026-0274,"June 10, 2026",CoreTech Distributors,Office Supplies,Printer Cartridge,500,1273.84,636920,20-06-2026,20-06-2026,Net 45,S. Iyer,South,0,On Time,1,June 2026
+PO-2026-0275,"July 29, 2026",Delta Packaging Co.,Packaging,Bubble Wrap Roll,100,159.07,15907,08-08-2026,11-08-2026,Advance 50%,N. Verma,North,3,Late,0,July 2026
+PO-2026-0276,"February 19, 2026",BrightSource Traders,Office Supplies,A4 Paper Ream,250,220.5,55125,26-02-2026,28-02-2026,Due on Receipt,P. Singh,South,2,Late,0,February 2026
+PO-2026-0277,"March 30, 2026",Global Maintenance Hub,Raw Materials,Copper Wire,300,306.37,91911,02-04-2026,01-04-2026,Net 45,S. Iyer,South,0,On Time,1,March 2026
+PO-2026-0278,"September 4, 2026",InstaPro Materials,Packaging,Corrugated Box,50,34.34,1717,22-09-2026,22-09-2026,Net 30,P. Singh,East,0,On Time,1,September 2026
+PO-2026-0279,"March 29, 2026",Jupiter Electronics,IT Equipment,SSD Drive,200,4421.38,884276,16-04-2026,16-04-2026,Net 30,P. Singh,North,0,On Time,1,March 2026
+PO-2026-0280,"February 24, 2026",CoreTech Distributors,Office Supplies,Desk Organizer,150,318.37,47755.5,01-03-2026,01-03-2026,Net 30,S. Iyer,North,0,On Time,1,February 2026
+PO-2026-0281,"September 5, 2026",BrightSource Traders,Office Supplies,Printer Cartridge,500,1182.18,591090,15-09-2026,15-09-2026,Net 15,K. Das,East,0,On Time,1,September 2026
+PO-2026-0282,"July 25, 2026",Alpha Industrial Supplies,Raw Materials,Copper Wire,100,296.21,29621,15-08-2026,15-08-2026,Net 30,A. Sharma,South,0,On Time,1,July 2026
+PO-2026-0283,"April 26, 2026",Kinetic Tools & Hardware,Safety,Safety Helmet,10,449.84,4498.4,01-05-2026,02-05-2026,Net 45,A. Sharma,North,1,Late,0,April 2026
+PO-2026-0284,"May 29, 2026",Evergreen Office Solutions,Safety,Safety Shoes,75,1256.27,94220.25,12-06-2026,12-06-2026,Advance 50%,R. Mehta,West,0,On Time,1,May 2026
+PO-2026-0285,"October 6, 2026",Evergreen Office Solutions,Safety,Reflective Jacket,75,521.48,39111,16-10-2026,16-10-2026,Advance 50%,N. Verma,South,0,On Time,1,October 2026
+PO-2026-0286,"September 28, 2026",Alpha Industrial Supplies,Maintenance,Bearing Set,250,886.9,221725,08-10-2026,07-10-2026,Net 15,N. Verma,South,0,On Time,1,September 2026
+PO-2026-0287,"January 4, 2026",Jupiter Electronics,IT Equipment,SSD Drive,25,4392.49,109812.25,11-01-2026,11-01-2026,Net 15,K. Das,North,0,On Time,1,January 2026
+PO-2026-0288,"February 23, 2026",Alpha Industrial Supplies,Raw Materials,PVC Granules,50,114.56,5728,09-03-2026,09-03-2026,Net 15,N. Verma,East,0,On Time,1,February 2026
+PO-2026-0289,"February 7, 2026",Kinetic Tools & Hardware,Safety,Safety Shoes,150,1270.08,190512,21-02-2026,20-02-2026,Advance 50%,P. Singh,East,0,On Time,1,February 2026
+PO-2026-0290,"February 16, 2026",BrightSource Traders,Packaging,Packing Tape,200,28.27,5654,09-03-2026,09-03-2026,Net 30,A. Sharma,West,0,On Time,1,February 2026
+PO-2026-0291,"July 21, 2026",Alpha Industrial Supplies,Raw Materials,Mild Steel Rod,10,86.36,863.6,28-07-2026,28-07-2026,Net 30,N. Verma,East,0,On Time,1,July 2026
+PO-2026-0292,"April 12, 2026",InstaPro Materials,Packaging,Corrugated Box,200,32.94,6588,26-04-2026,24-04-2026,Net 30,R. Mehta,West,0,On Time,1,April 2026
+PO-2026-0293,"July 17, 2026",BrightSource Traders,Office Supplies,Ball Pen Box,300,177.13,53139,04-08-2026,03-08-2026,Net 30,S. Iyer,South,0,On Time,1,July 2026
+PO-2026-0294,"September 2, 2026",Delta Packaging Co.,Packaging,Packing Tape,250,28.07,7017.5,16-09-2026,16-09-2026,Due on Receipt,A. Sharma,North,0,On Time,1,September 2026
+PO-2026-0295,"February 1, 2026",Evergreen Office Solutions,Office Supplies,Desk Organizer,50,309.77,15488.5,15-02-2026,14-02-2026,Net 15,P. Singh,North,0,On Time,1,February 2026
+PO-2026-0296,"June 17, 2026",Jupiter Electronics,IT Equipment,Wireless Keyboard,20,894.62,17892.4,27-06-2026,26-06-2026,Net 30,K. Das,East,0,On Time,1,June 2026
+PO-2026-0297,"March 30, 2026",Metro Commercial Supplies,Office Supplies,Ball Pen Box,25,184.84,4621,17-04-2026,16-04-2026,Net 30,P. Singh,South,0,On Time,1,March 2026
+PO-2026-0298,"June 28, 2026",Jupiter Electronics,IT Equipment,Network Switch,10,2868.74,28687.4,12-07-2026,12-07-2026,Net 30,P. Singh,North,0,On Time,1,June 2026
+PO-2026-0299,"April 7, 2026",Delta Packaging Co.,Packaging,Corrugated Box,75,33.29,2496.75,14-04-2026,14-04-2026,Net 30,K. Das,North,0,On Time,1,April 2026
+PO-2026-0300,"June 16, 2026",Alpha Industrial Supplies,Maintenance,Welding Electrode,300,140.24,42072,26-06-2026,26-06-2026,Net 30,P. Singh,West,0,On Time,1,June 2026
+PO-2026-0301,"January 29, 2026",InstaPro Materials,Raw Materials,PVC Granules,50,121.43,6071.5,19-02-2026,19-02-2026,Due on Receipt,A. Sharma,North,0,On Time,1,January 2026
+PO-2026-0302,"August 7, 2026",BrightSource Traders,Packaging,Corrugated Box,75,31.85,2388.75,10-08-2026,10-08-2026,Net 45,R. Mehta,West,0,On Time,1,August 2026
+PO-2026-0303,"June 3, 2026",Global Maintenance Hub,Raw Materials,Mild Steel Rod,100,92.28,9228,08-06-2026,08-06-2026,Net 45,K. Das,North,0,On Time,1,June 2026
+PO-2026-0304,"July 26, 2026",Alpha Industrial Supplies,Raw Materials,Mild Steel Rod,100,86.53,8653,02-08-2026,02-08-2026,Net 30,P. Singh,West,0,On Time,1,July 2026
+PO-2026-0305,"March 24, 2026",Alpha Industrial Supplies,Maintenance,Industrial Lubricant,20,648.25,12965,29-03-2026,28-03-2026,Net 45,N. Verma,North,0,On Time,1,March 2026
+PO-2026-0306,"May 17, 2026",Alpha Industrial Supplies,Maintenance,Welding Electrode,75,137.16,10287,07-06-2026,06-06-2026,Net 30,K. Das,West,0,On Time,1,May 2026
+PO-2026-0307,"October 10, 2026",Horizon Safety Products,Safety,Protective Gloves,75,97.46,7309.5,28-10-2026,28-10-2026,Net 30,A. Sharma,East,0,On Time,1,October 2026
+PO-2026-0308,"September 30, 2026",Alpha Industrial Supplies,Maintenance,Air Filter,100,478.95,47895,14-10-2026,14-10-2026,Net 45,S. Iyer,East,0,On Time,1,September 2026
+PO-2026-0309,"March 4, 2026",Alpha Industrial Supplies,Maintenance,Welding Electrode,50,134.18,6709,11-03-2026,11-03-2026,Net 30,K. Das,West,0,On Time,1,March 2026
+PO-2026-0310,"February 7, 2026",Delta Packaging Co.,Packaging,Bubble Wrap Roll,50,164.08,8204,17-02-2026,16-02-2026,Net 30,K. Das,North,0,On Time,1,February 2026
+PO-2026-0311,"September 21, 2026",CoreTech Distributors,IT Equipment,Optical Mouse,20,382.95,7659,01-10-2026,01-10-2026,Net 30,K. Das,North,0,On Time,1,September 2026
+PO-2026-0312,"July 6, 2026",Horizon Safety Products,Safety,Reflective Jacket,75,565.98,42448.5,16-07-2026,15-07-2026,Net 30,N. Verma,South,0,On Time,1,July 2026
+PO-2026-0313,"April 2, 2026",Horizon Safety Products,Safety,Safety Helmet,50,449.6,22480,12-04-2026,12-04-2026,Net 30,P. Singh,South,0,On Time,1,April 2026
+PO-2026-0314,"May 9, 2026",Alpha Industrial Supplies,Maintenance,Welding Electrode,200,135.43,27086,16-05-2026,16-05-2026,Net 30,S. Iyer,North,0,On Time,1,May 2026
+PO-2026-0315,"January 21, 2026",Jupiter Electronics,IT Equipment,SSD Drive,150,4495.31,674296.5,28-01-2026,28-01-2026,Due on Receipt,P. Singh,West,0,On Time,1,January 2026
+PO-2026-0316,"March 2, 2026",Global Maintenance Hub,Maintenance,Industrial Lubricant,50,697.09,34854.5,20-03-2026,22-03-2026,Due on Receipt,S. Iyer,West,2,Late,0,March 2026
+PO-2026-0317,"October 22, 2026",Horizon Safety Products,Safety,Safety Helmet,40,436.94,17477.6,25-10-2026,25-10-2026,Net 30,S. Iyer,South,0,On Time,1,October 2026
+PO-2026-0318,"August 2, 2026",Kinetic Tools & Hardware,Safety,Safety Shoes,40,1304.96,52198.4,09-08-2026,08-08-2026,Net 30,S. Iyer,North,0,On Time,1,August 2026
+PO-2026-0319,"May 14, 2026",InstaPro Materials,Packaging,Bubble Wrap Roll,200,172.11,34422,21-05-2026,20-05-2026,Advance 50%,R. Mehta,South,0,On Time,1,May 2026
+PO-2026-0320,"June 11, 2026",Horizon Safety Products,Safety,Safety Shoes,75,1192.07,89405.25,21-06-2026,21-06-2026,Net 30,P. Singh,South,0,On Time,1,June 2026
+PO-2026-0321,"March 13, 2026",CoreTech Distributors,Office Supplies,Desk Organizer,500,323.34,161670,31-03-2026,31-03-2026,Net 45,S. Iyer,South,0,On Time,1,March 2026
+PO-2026-0322,"September 3, 2026",Delta Packaging Co.,Packaging,Corrugated Box,100,32.38,3238,06-09-2026,13-09-2026,Net 30,S. Iyer,North,7,Late,0,September 2026
+PO-2026-0323,"January 17, 2026",Evergreen Office Solutions,Safety,Protective Gloves,25,96.14,2403.5,22-01-2026,22-01-2026,Net 15,A. Sharma,East,0,On Time,1,January 2026
+PO-2026-0324,"July 26, 2026",Alpha Industrial Supplies,Raw Materials,Copper Wire,250,286.99,71747.5,31-07-2026,30-07-2026,Net 45,A. Sharma,West,0,On Time,1,July 2026
+PO-2026-0325,"March 27, 2026",InstaPro Materials,Packaging,Corrugated Box,250,32.54,8135,10-04-2026,10-04-2026,Advance 50%,S. Iyer,East,0,On Time,1,March 2026
+PO-2026-0326,"January 30, 2026",FastTrack Components,Raw Materials,Mild Steel Rod,100,90.85,9085,02-02-2026,02-02-2026,Net 15,K. Das,West,0,On Time,1,January 2026
+PO-2026-0327,"August 8, 2026",BrightSource Traders,Packaging,Packing Tape,100,26.45,2645,18-08-2026,20-08-2026,Due on Receipt,R. Mehta,North,2,Late,0,August 2026
+PO-2026-0328,"July 25, 2026",FastTrack Components,Raw Materials,Mild Steel Rod,50,92.59,4629.5,28-07-2026,28-07-2026,Net 45,R. Mehta,East,0,On Time,1,July 2026
+PO-2026-0329,"August 23, 2026",InstaPro Materials,Packaging,Bubble Wrap Roll,250,167.7,41925,02-09-2026,02-09-2026,Net 15,N. Verma,West,0,On Time,1,August 2026
+PO-2026-0330,"October 22, 2026",Evergreen Office Solutions,Safety,Safety Helmet,150,427.9,64185,05-11-2026,05-11-2026,Net 45,P. Singh,East,0,On Time,1,October 2026
+PO-2026-0331,"August 8, 2026",Horizon Safety Products,Safety,Safety Shoes,50,1251.13,62556.5,18-08-2026,17-08-2026,Advance 50%,S. Iyer,South,0,On Time,1,August 2026
+PO-2026-0332,"September 26, 2026",InstaPro Materials,Raw Materials,Mild Steel Rod,150,92.54,13881,03-10-2026,03-10-2026,Net 30,R. Mehta,South,0,On Time,1,September 2026
+PO-2026-0333,"July 26, 2026",Kinetic Tools & Hardware,Safety,Reflective Jacket,100,569.85,56985,02-08-2026,31-07-2026,Net 30,K. Das,South,0,On Time,1,July 2026
+PO-2026-0334,"August 10, 2026",Global Maintenance Hub,Maintenance,Bearing Set,40,963.69,38547.6,20-08-2026,23-08-2026,Net 30,P. Singh,West,3,Late,0,August 2026
+PO-2026-0335,"July 26, 2026",Jupiter Electronics,IT Equipment,Optical Mouse,200,396.87,79374,31-07-2026,31-07-2026,Net 30,A. Sharma,North,0,On Time,1,July 2026
+PO-2026-0336,"April 6, 2026",CoreTech Distributors,Office Supplies,A4 Paper Ream,40,239.7,9588,16-04-2026,16-04-2026,Net 30,K. Das,East,0,On Time,1,April 2026
+PO-2026-0337,"April 14, 2026",FastTrack Components,Raw Materials,Aluminium Sheet,150,185.4,27810,28-04-2026,26-04-2026,Advance 50%,N. Verma,East,0,On Time,1,April 2026
+PO-2026-0338,"March 2, 2026",Metro Commercial Supplies,Office Supplies,Desk Organizer,250,336.83,84207.5,23-03-2026,23-03-2026,Net 30,A. Sharma,East,0,On Time,1,March 2026
+PO-2026-0339,"October 31, 2026",Alpha Industrial Supplies,Raw Materials,Aluminium Sheet,50,174.34,8717,07-11-2026,07-11-2026,Net 15,P. Singh,West,0,On Time,1,October 2026
+PO-2026-0340,"January 25, 2026",Evergreen Office Solutions,Office Supplies,Printer Cartridge,20,1248.68,24973.6,04-02-2026,04-02-2026,Net 15,A. Sharma,West,0,On Time,1,January 2026
+PO-2026-0341,"May 19, 2026",Global Maintenance Hub,Maintenance,Air Filter,300,529.81,158943,24-05-2026,07-06-2026,Net 45,A. Sharma,South,14,Late,0,May 2026
+PO-2026-0342,"July 22, 2026",InstaPro Materials,Packaging,Bubble Wrap Roll,300,157.82,47346,09-08-2026,08-08-2026,Net 15,P. Singh,North,0,On Time,1,July 2026
+PO-2026-0343,"February 28, 2026",Horizon Safety Products,Safety,Safety Shoes,150,1215.11,182266.5,05-03-2026,05-03-2026,Net 30,N. Verma,South,0,On Time,1,February 2026
+PO-2026-0344,"April 3, 2026",FastTrack Components,Raw Materials,Aluminium Sheet,300,189.51,56853,06-04-2026,06-04-2026,Net 30,N. Verma,West,0,On Time,1,April 2026
+PO-2026-0345,"June 15, 2026",Jupiter Electronics,IT Equipment,Optical Mouse,100,371.85,37185,20-06-2026,20-06-2026,Due on Receipt,R. Mehta,East,0,On Time,1,June 2026
+PO-2026-0346,"May 30, 2026",Global Maintenance Hub,Raw Materials,Copper Wire,150,308.64,46296,02-06-2026,31-05-2026,Net 45,K. Das,South,0,On Time,1,May 2026
+PO-2026-0347,"August 27, 2026",Global Maintenance Hub,Raw Materials,Aluminium Sheet,150,193.96,29094,14-09-2026,14-09-2026,Net 30,A. Sharma,East,0,On Time,1,August 2026
+PO-2026-0348,"July 26, 2026",Global Maintenance Hub,Maintenance,Air Filter,250,513.96,128490,29-07-2026,29-07-2026,Due on Receipt,A. Sharma,North,0,On Time,1,July 2026
+PO-2026-0349,"January 11, 2026",Kinetic Tools & Hardware,Safety,Safety Helmet,200,425.13,85026,21-01-2026,19-01-2026,Net 15,S. Iyer,West,0,On Time,1,January 2026
+PO-2026-0350,"October 23, 2026",Metro Commercial Supplies,Safety,Safety Helmet,20,443.29,8865.8,26-10-2026,26-10-2026,Net 45,S. Iyer,South,0,On Time,1,October 2026
+PO-2026-0351,"January 28, 2026",Alpha Industrial Supplies,Maintenance,Welding Electrode,50,133.12,6656,02-02-2026,02-02-2026,Net 30,K. Das,South,0,On Time,1,January 2026
+PO-2026-0352,"October 29, 2026",Jupiter Electronics,IT Equipment,Network Switch,200,2987.8,597560,03-11-2026,03-11-2026,Net 15,P. Singh,West,0,On Time,1,October 2026
+PO-2026-0353,"May 25, 2026",Delta Packaging Co.,Packaging,Bubble Wrap Roll,75,159.81,11985.75,08-06-2026,08-06-2026,Net 30,A. Sharma,West,0,On Time,1,May 2026
+PO-2026-0354,"April 16, 2026",Global Maintenance Hub,Raw Materials,PVC Granules,50,119.49,5974.5,26-04-2026,10-05-2026,Advance 50%,N. Verma,South,14,Late,0,April 2026
+PO-2026-0355,"July 27, 2026",CoreTech Distributors,Office Supplies,A4 Paper Ream,150,250.51,37576.5,06-08-2026,05-08-2026,Net 15,N. Verma,East,0,On Time,1,July 2026
+PO-2026-0356,"August 17, 2026",InstaPro Materials,Raw Materials,PVC Granules,75,123.96,9297,31-08-2026,30-08-2026,Net 30,N. Verma,East,0,On Time,1,August 2026
+PO-2026-0357,"July 6, 2026",Metro Commercial Supplies,Maintenance,Air Filter,25,530.81,13270.25,13-07-2026,13-07-2026,Advance 50%,K. Das,West,0,On Time,1,July 2026
+PO-2026-0358,"January 6, 2026",Metro Commercial Supplies,Safety,Safety Helmet,50,452,22600,20-01-2026,20-01-2026,Net 30,S. Iyer,East,0,On Time,1,January 2026
+PO-2026-0359,"May 7, 2026",Delta Packaging Co.,Packaging,Packing Tape,40,27.56,1102.4,14-05-2026,14-05-2026,Advance 50%,R. Mehta,North,0,On Time,1,May 2026
+PO-2026-0360,"September 30, 2026",Horizon Safety Products,Safety,Safety Helmet,40,423.04,16921.6,05-10-2026,19-10-2026,Net 45,P. Singh,South,14,Late,0,September 2026
+PO-2026-0361,"August 17, 2026",Jupiter Electronics,IT Equipment,Wireless Keyboard,75,867.65,65073.75,27-08-2026,27-08-2026,Due on Receipt,R. Mehta,North,0,On Time,1,August 2026
+PO-2026-0362,"June 20, 2026",InstaPro Materials,Raw Materials,Aluminium Sheet,10,193.51,1935.1,25-06-2026,25-06-2026,Net 45,A. Sharma,West,0,On Time,1,June 2026
+PO-2026-0363,"June 29, 2026",FastTrack Components,Raw Materials,Aluminium Sheet,40,178.86,7154.4,06-07-2026,05-07-2026,Due on Receipt,P. Singh,South,0,On Time,1,June 2026
+PO-2026-0364,"February 11, 2026",InstaPro Materials,Packaging,Packing Tape,50,29.52,1476,25-02-2026,24-02-2026,Net 30,S. Iyer,North,0,On Time,1,February 2026
+PO-2026-0365,"April 12, 2026",Global Maintenance Hub,Maintenance,Air Filter,10,524.9,5249,26-04-2026,26-04-2026,Net 15,P. Singh,South,0,On Time,1,April 2026
+PO-2026-0366,"June 5, 2026",Horizon Safety Products,Safety,Safety Shoes,100,1329.19,132919,15-06-2026,15-06-2026,Net 45,S. Iyer,East,0,On Time,1,June 2026
+PO-2026-0367,"June 26, 2026",FastTrack Components,IT Equipment,Optical Mouse,40,401.19,16047.6,06-07-2026,08-07-2026,Net 30,P. Singh,West,2,Late,0,June 2026
+PO-2026-0368,"October 23, 2026",CoreTech Distributors,Office Supplies,Desk Organizer,100,318.19,31819,13-11-2026,13-11-2026,Net 30,P. Singh,North,0,On Time,1,October 2026
+PO-2026-0369,"October 14, 2026",CoreTech Distributors,Office Supplies,Desk Organizer,25,305.94,7648.5,24-10-2026,24-10-2026,Net 45,R. Mehta,West,0,On Time,1,October 2026
+PO-2026-0370,"June 1, 2026",InstaPro Materials,Raw Materials,Copper Wire,200,324.56,64912,15-06-2026,15-06-2026,Net 30,S. Iyer,West,0,On Time,1,June 2026
+PO-2026-0371,"May 20, 2026",Evergreen Office Solutions,Safety,Safety Shoes,300,1277.18,383154,27-05-2026,27-05-2026,Net 30,A. Sharma,West,0,On Time,1,May 2026
+PO-2026-0372,"October 21, 2026",Jupiter Electronics,IT Equipment,Optical Mouse,150,391.28,58692,11-11-2026,10-11-2026,Net 45,A. Sharma,South,0,On Time,1,October 2026
+PO-2026-0373,"April 22, 2026",Global Maintenance Hub,Maintenance,Welding Electrode,40,146.09,5843.6,27-04-2026,02-05-2026,Net 45,R. Mehta,South,5,Late,0,April 2026
+PO-2026-0374,"July 19, 2026",Delta Packaging Co.,Packaging,Corrugated Box,200,32.67,6534,02-08-2026,02-08-2026,Net 30,P. Singh,North,0,On Time,1,July 2026
+PO-2026-0375,"February 28, 2026",Global Maintenance Hub,Maintenance,Industrial Lubricant,100,694.16,69416,05-03-2026,05-03-2026,Net 30,S. Iyer,North,0,On Time,1,February 2026
+PO-2026-0376,"April 4, 2026",Jupiter Electronics,IT Equipment,Optical Mouse,40,434.78,17391.2,25-04-2026,25-04-2026,Net 15,N. Verma,North,0,On Time,1,April 2026
+PO-2026-0377,"February 9, 2026",InstaPro Materials,Packaging,Bubble Wrap Roll,500,163.73,81865,23-02-2026,02-03-2026,Net 15,P. Singh,North,7,Late,0,February 2026
+PO-2026-0378,"June 24, 2026",Jupiter Electronics,IT Equipment,Optical Mouse,20,409.4,8188,04-07-2026,03-07-2026,Net 30,S. Iyer,South,0,On Time,1,June 2026
+PO-2026-0379,"March 13, 2026",Global Maintenance Hub,Raw Materials,Copper Wire,200,307.4,61480,20-03-2026,18-03-2026,Net 15,K. Das,South,0,On Time,1,March 2026
+PO-2026-0380,"January 26, 2026",Horizon Safety Products,Safety,Safety Helmet,300,444.52,133356,02-02-2026,02-02-2026,Net 45,N. Verma,North,0,On Time,1,January 2026
+PO-2026-0381,"February 13, 2026",Metro Commercial Supplies,Safety,Safety Helmet,20,456.69,9133.8,27-02-2026,27-02-2026,Net 30,R. Mehta,West,0,On Time,1,February 2026
+PO-2026-0382,"May 25, 2026",Alpha Industrial Supplies,Maintenance,Industrial Lubricant,250,638.86,159715,15-06-2026,14-06-2026,Net 30,K. Das,North,0,On Time,1,May 2026
+PO-2026-0383,"October 23, 2026",Alpha Industrial Supplies,Raw Materials,Mild Steel Rod,25,82.06,2051.5,10-11-2026,10-11-2026,Net 30,P. Singh,East,0,On Time,1,October 2026
+PO-2026-0384,"September 21, 2026",Metro Commercial Supplies,Maintenance,Bearing Set,20,1002.98,20059.6,01-10-2026,01-10-2026,Net 30,K. Das,South,0,On Time,1,September 2026
+PO-2026-0385,"July 16, 2026",Delta Packaging Co.,Packaging,Bubble Wrap Roll,200,153.31,30662,03-08-2026,03-08-2026,Due on Receipt,S. Iyer,South,0,On Time,1,July 2026
+PO-2026-0386,"January 6, 2026",BrightSource Traders,Office Supplies,Ball Pen Box,40,156.95,6278,24-01-2026,24-01-2026,Net 30,N. Verma,South,0,On Time,1,January 2026
+PO-2026-0387,"April 16, 2026",Delta Packaging Co.,Packaging,Stretch Film,10,214.78,2147.8,23-04-2026,22-04-2026,Due on Receipt,N. Verma,South,0,On Time,1,April 2026
+PO-2026-0388,"September 8, 2026",Jupiter Electronics,IT Equipment,Network Switch,200,2900.66,580132,29-09-2026,29-09-2026,Net 30,P. Singh,North,0,On Time,1,September 2026
+PO-2026-0389,"May 5, 2026",CoreTech Distributors,Office Supplies,Ball Pen Box,40,175.28,7011.2,12-05-2026,12-05-2026,Net 30,A. Sharma,South,0,On Time,1,May 2026
+PO-2026-0390,"April 4, 2026",Kinetic Tools & Hardware,Maintenance,Bearing Set,20,939.13,18782.6,07-04-2026,07-04-2026,Net 30,P. Singh,East,0,On Time,1,April 2026
+PO-2026-0391,"June 22, 2026",Alpha Industrial Supplies,Raw Materials,Mild Steel Rod,40,83.01,3320.4,29-06-2026,27-06-2026,Net 30,A. Sharma,East,0,On Time,1,June 2026
+PO-2026-0392,"May 24, 2026",Evergreen Office Solutions,Office Supplies,Ball Pen Box,10,170.66,1706.6,07-06-2026,07-06-2026,Net 30,S. Iyer,West,0,On Time,1,May 2026
+PO-2026-0393,"October 10, 2026",Metro Commercial Supplies,Packaging,Bubble Wrap Roll,100,172.66,17266,20-10-2026,20-10-2026,Net 30,P. Singh,North,0,On Time,1,October 2026
+PO-2026-0394,"October 19, 2026",CoreTech Distributors,IT Equipment,SSD Drive,200,4079.82,815964,09-11-2026,09-11-2026,Net 30,N. Verma,North,0,On Time,1,October 2026
+PO-2026-0395,"March 12, 2026",Alpha Industrial Supplies,Maintenance,Bearing Set,20,790.64,15812.8,19-03-2026,19-03-2026,Net 30,R. Mehta,North,0,On Time,1,March 2026
+PO-2026-0396,"October 12, 2026",Jupiter Electronics,IT Equipment,Network Switch,25,2932.31,73307.75,19-10-2026,19-10-2026,Net 45,S. Iyer,South,0,On Time,1,October 2026
+PO-2026-0397,"February 3, 2026",Alpha Industrial Supplies,Raw Materials,Copper Wire,25,275.25,6881.25,21-02-2026,23-02-2026,Net 30,P. Singh,South,2,Late,0,February 2026
+PO-2026-0398,"May 28, 2026",CoreTech Distributors,IT Equipment,Network Switch,150,2807.71,421156.5,15-06-2026,15-06-2026,Net 45,S. Iyer,South,0,On Time,1,May 2026
+PO-2026-0399,"October 27, 2026",Horizon Safety Products,Safety,Safety Helmet,20,436.46,8729.2,06-11-2026,06-11-2026,Net 30,R. Mehta,East,0,On Time,1,October 2026
+PO-2026-0400,"September 30, 2026",Evergreen Office Solutions,Safety,Protective Gloves,75,97,7275,10-10-2026,10-10-2026,Net 30,P. Singh,East,0,On Time,1,September 2026
