@@ -1,0 +1,78 @@
+# Procurement & Supplier Performance Analysis
+
+## 1. Project Overview
+
+This project analyses procurement transactions to evaluate spending patterns, supplier performance, delivery reliability, and regional procurement activity.
+
+The objective is to identify key procurement trends and generate actionable business insights using Excel, SQL, and Power BI.
+
+## 2. Dataset Overview
+
+- Total purchase order records: 400
+- Number of suppliers: 12
+- Number of product categories: 6
+- Number of products: 24
+- Analysis period: January–October 2026
+
+## 3. Key Procurement Metrics
+
+- Total Procurement Spend: ₹30,843,669.95
+- Average Purchase Order Value: ₹77,109.17
+- Overall On-Time Delivery Rate: 88.25%
+- Average Delivery Delay: 0.57 days
+
+## 4. Key Business Insights
+
+### Supplier Performance
+- Jupiter Electronics recorded the highest procurement spend of ₹8.62 million and an on-time delivery rate of 100%.
+- CoreTech Distributors achieved an on-time delivery rate of 95.83%.
+- Global Maintenance Hub recorded the lowest on-time delivery rate at 75.56%.
+- Delta Packaging Co. and InstaPro Materials also showed weak delivery performance.
+
+### Category Analysis
+- IT Equipment accounted for the largest share of procurement spending at 45.84%.
+- Packaging contributed the smallest share at 2.73%.
+- Raw Materials recorded the highest number of purchase orders (86).
+
+### Regional Analysis
+- North recorded the highest procurement spend at approximately ₹8.24 million.
+- West had the highest purchase order volume, with 116 records.
+- East achieved the highest on-time delivery rate at 93.55%.
+- North recorded the lowest regional on-time delivery rate at 82.98%.
+
+### Buyer Analysis
+- R. Mehta recorded the highest on-time delivery rate at 92%.
+- P. Singh recorded the lowest rate at 85.29%, despite handling the highest total procurement spend.
+
+### Supplier Risk Identification
+Four suppliers met the analysis criteria of procurement spend above ₹1 million and on-time delivery below 90%:
+- Global Maintenance Hub
+- Metro Commercial Supplies
+- FastTrack Components
+- Kinetic Tools & Hardware
+
+## 5. Tools and Techniques
+
+**Microsoft Excel**
+- PivotTables and PivotCharts
+- XLOOKUP, FILTER, SORTBY, TAKE and SEQUENCE
+- LET, IFS, SUMPRODUCT and RANK.EQ
+- Interactive supplier lookup and dashboard
+
+**SQL (SQLite)**
+- Data validation and aggregation
+- GROUP BY, CASE WHEN and subqueries
+- Supplier performance classification
+- RANK() window function
+- Procurement spend and delivery analysis
+
+**Power BI**
+- DAX measures
+- Interactive slicers
+- KPI cards
+- Treemap, combo chart, scatter plot and clustered bar chart
+- Interactive procurement dashboard
+
+## 6. Project Outcome
+
+The analysis provides a consolidated view of procurement spending and supplier delivery performance. It highlights high-spend categories, reliable suppliers, regional delivery differences, and suppliers that may require closer monitoring.
