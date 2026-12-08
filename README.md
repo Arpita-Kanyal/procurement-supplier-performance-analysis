@@ -100,7 +100,7 @@ The interactive dashboard provides:
 - Interactive filters for category, supplier, region, and buyer.
 ### Dashboard Preview
 
-![Procurement Dashboard](05_Documentation/Procurement_Dashboard.png)
+![Procurement Dashboard](Documentation/Procurement_Dashboard.png)
 
 ## Project Structure
 
