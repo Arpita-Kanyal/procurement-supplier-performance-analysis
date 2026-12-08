@@ -98,6 +98,9 @@ The interactive dashboard provides:
 - Supplier spend vs delivery performance (Scatter Plot).
 - Regional procurement spend (Clustered Bar Chart).
 - Interactive filters for category, supplier, region, and buyer.
+### Dashboard Preview
+
+![Procurement Dashboard](05_Documentation/Procurement_Dashboard.png)
 
 ## Project Structure
 
